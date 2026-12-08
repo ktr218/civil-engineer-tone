@@ -100,7 +100,7 @@ claude.ai에서 쓰려면 `skills/civil-engineer-tone` 폴더를 zip으로 묶�
 
 ### ChatGPT · Gemini (웹·앱)
 
-[`prompts/universal.md`](prompts/universal.md)는 규칙, 용어, 예시를 한 파일(약 5,800자)로 압축한 지침입니다.
+[`prompts/universal.md`](prompts/universal.md)는 규칙, 용어, 예시를 한 파일(약 5,900자)로 압축한 지침입니다.
 
 - **ChatGPT**: GPT 만들기 → 구성 → 지침 칸에 `universal.md` 내용을 그대로 붙여 넣습니다. 지침 한도 8,000자 안에 들어갑니다.
 - **Gemini**: Gem 만들기 → 안내 칸에 같은 내용을 붙여 넣습니다.
